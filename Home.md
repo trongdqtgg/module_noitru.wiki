@@ -1,3 +1,3 @@
 Welcome to the module_noitru wiki!
 # Xin chào mình là
-![](/Capture.PNG)
+![](https://github.com/trongdqtgg/module_noitru/blob/master/Capture.PNG)
